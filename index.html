@@ -1,25 +1,24 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
     <title>Василенко Екатерина Игоревна | Психолог</title>
-    
+   
     <!-- Подключение шрифтов: элегантный Playfair Display для заголовков и мягкий Inter для текста -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
-    
+   
     <!-- Font Awesome для иконок -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    
+   
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
-
 
         body {
             font-family: 'Inter', sans-serif;
@@ -29,7 +28,6 @@
             font-weight: 300;
             overflow-x: hidden;
         }
-
 
         /* Пастельная палитра в стиле Pinterest */
         :root {
@@ -44,7 +42,6 @@
             --shadow-soft: 0 8px 30px rgba(160, 140, 130, 0.12);
             --border-soft: 1px solid rgba(180, 160, 150, 0.2);
         }
-
 
         /* Акварельный фоновый элемент */
         body::before {
@@ -61,13 +58,11 @@
             pointer-events: none;
         }
 
-
         .container {
             max-width: 1100px;
             margin: 0 auto;
             padding: 0 25px;
         }
-
 
         /* Шапка */
         header {
@@ -82,7 +77,6 @@
             z-index: 100;
         }
 
-
         .logo {
             font-family: 'Playfair Display', serif;
             font-size: 2.4rem;
@@ -92,7 +86,6 @@
             margin-bottom: 5px;
         }
 
-
         .subtitle {
             font-size: 0.95rem;
             color: #9b8c84;
@@ -100,7 +93,6 @@
             letter-spacing: 3px;
             font-weight: 300;
         }
-
 
         /* Герой-секция */
         .hero {
@@ -111,11 +103,9 @@
             padding: 50px 0 70px;
         }
 
-
         .hero-text {
             flex: 1 1 400px;
         }
-
 
         .hero-text h1 {
             font-family: 'Playfair Display', serif;
@@ -126,7 +116,6 @@
             margin-bottom: 20px;
         }
 
-
         .hero-text .accent {
             font-style: italic;
             color: #b39b8b;
@@ -135,14 +124,12 @@
             margin-top: 5px;
         }
 
-
         .hero-text p {
             font-size: 1.1rem;
             margin-bottom: 30px;
             color: #6b5e5a;
             max-width: 450px;
         }
-
 
         .btn {
             display: inline-block;
@@ -159,7 +146,6 @@
             font-size: 0.95rem;
         }
 
-
         .btn:hover {
             background: #dbb9a1;
             color: white;
@@ -167,12 +153,10 @@
             transform: translateY(-2px);
         }
 
-
         .hero-image {
             flex: 1 1 350px;
             position: relative;
         }
-
 
         .image-frame {
             width: 100%;
@@ -189,7 +173,6 @@
             background-position: center;
         }
 
-
         /* Секция достижений (пастельные плитки) */
         .features {
             display: grid;
@@ -198,7 +181,6 @@
             padding: 60px 0;
             text-align: center;
         }
-
 
         .feature-card {
             background: rgba(255, 255, 255, 0.6);
@@ -210,18 +192,15 @@
             transition: transform 0.3s ease;
         }
 
-
         .feature-card:hover {
             transform: translateY(-8px);
         }
-
 
         .feature-card i {
             font-size: 2.2rem;
             color: #c9b7ab;
             margin-bottom: 15px;
         }
-
 
         .feature-card h3 {
             font-family: 'Playfair Display', serif;
@@ -231,12 +210,10 @@
             font-size: 1.3rem;
         }
 
-
         .feature-card p {
             font-size: 0.9rem;
             color: #8b7e77;
         }
-
 
         /* Цитата */
         .quote-section {
@@ -249,7 +226,6 @@
             border: var(--border-soft);
         }
 
-
         .quote {
             font-family: 'Playfair Display', serif;
             font-size: 1.8rem;
@@ -260,7 +236,6 @@
             font-weight: 500;
         }
 
-
         .quote-author {
             font-size: 1rem;
             color: #9b8c84;
@@ -268,13 +243,11 @@
             text-transform: uppercase;
         }
 
-
         /* Услуги */
         .services {
             padding: 70px 0;
             text-align: center;
         }
-
 
         .section-title {
             font-family: 'Playfair Display', serif;
@@ -284,7 +257,6 @@
             font-weight: 500;
         }
 
-
         .section-desc {
             color: #8b7e77;
             margin-bottom: 50px;
@@ -293,13 +265,11 @@
             margin-right: auto;
         }
 
-
         .service-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 30px;
         }
-
 
         .service-card {
             background: white;
@@ -310,19 +280,16 @@
             transition: all 0.3s ease;
         }
 
-
         .service-card:hover {
             background: #fdf6ef;
             border-color: #e8d1c5;
         }
-
 
         .service-card i {
             font-size: 2rem;
             color: #c9b7ab;
             margin-bottom: 18px;
         }
-
 
         .service-card h4 {
             font-family: 'Playfair Display', serif;
@@ -332,7 +299,6 @@
             margin-bottom: 10px;
         }
 
-
         .price {
             display: block;
             margin-top: 15px;
@@ -340,7 +306,6 @@
             color: #b39b8b;
             font-size: 1.1rem;
         }
-
 
         /* Футер */
         footer {
@@ -353,7 +318,6 @@
             border-top: var(--border-soft);
         }
 
-
         .footer-name {
             font-family: 'Playfair Display', serif;
             font-size: 1.6rem;
@@ -361,18 +325,15 @@
             margin-bottom: 10px;
         }
 
-
         .footer-contact {
             color: #6b5e5a;
             margin: 8px 0;
             font-size: 0.95rem;
         }
 
-
         .social-icons {
             margin: 20px 0;
         }
-
 
         .social-icons a {
             color: #9b8c84;
@@ -381,18 +342,15 @@
             transition: color 0.3s;
         }
 
-
         .social-icons a:hover {
             color: #dbb9a1;
         }
-
 
         .copyright {
             font-size: 0.8rem;
             color: #b3a59b;
             margin-top: 15px;
         }
-
 
         /* Адаптивность */
         @media (max-width: 768px) {
@@ -430,25 +388,23 @@
         </div>
     </header>
 
-
     <main class="container">
         <section class="hero">
             <div class="hero-text">
                 <h1>
-                    Лучший специалист<br>
-                    <span class="accent">из возможных</span>
+                    Практикующий специалист<br>
                 </h1>
                 <p>
-                    Василенко Екатерина Игоревна — дипломированный психолог с 12-летним опытом. 
+                    Василенко Екатерина Игоревна — психолог-студент, начинающий свой профессиональный путь.
                     Бережно сопровождаю вас на пути к гармонии, осознанности и внутренней свободе.
                 </p>
-                <a href="#" class="btn">Записаться на консультацию</a>
+                <!-- КНОПКА ТЕПЕРЬ ВЕДЁТ НА ВК -->
+                <a href="https://vk.ru/id168347190" target="_blank" class="btn">Записаться на консультацию</a>
             </div>
             <div class="hero-image">
                 <div class="image-frame" aria-label="Силуэт психолога Екатерины Василенко"></div>
             </div>
         </section>
-
 
         <!-- Блок с преимуществами -->
         <div class="features">
@@ -459,7 +415,7 @@
             </div>
             <div class="feature-card">
                 <i class="fas fa-star"></i>
-                <h3>12 лет практики</h3>
+                <h3>онлайн практика и личные встречи</h3>
                 <p>Сотни благодарных клиентов</p>
             </div>
             <div class="feature-card">
@@ -474,42 +430,39 @@
             </div>
         </div>
 
-
         <!-- Цитата -->
         <div class="quote-section">
             <p class="quote">«Каждый человек — это целая вселенная. Моя задача — помочь вам услышать себя и найти внутренние опоры.»</p>
             <p class="quote-author">Екатерина Василенко</p>
         </div>
 
-
         <!-- Услуги -->
         <div class="services">
             <h2 class="section-title">С чем я работаю</h2>
             <p class="section-desc">Выберите формат, который подходит именно вам</p>
-            
+           
             <div class="service-grid">
                 <div class="service-card">
                     <i class="fas fa-comments"></i>
                     <h4>Индивидуальная сессия</h4>
                     <p>Очная или онлайн-встреча один на один. Разбор личных запросов, тревожности, самооценки.</p>
-                    <span class="price">от 4 500 ₽</span>
+                    <span class="price">от 1 800 ₽</span>
                 </div>
                 <div class="service-card">
                     <i class="fas fa-users"></i>
                     <h4>Парная терапия</h4>
                     <p>Помогаю парам услышать друг друга, восстановить доверие и близость.</p>
-                    <span class="price">от 6 500 ₽</span>
+                    <span class="price">от 2 500 ₽</span>
                 </div>
                 <div class="service-card">
                     <i class="fas fa-spa"></i>
                     <h4>Арт-терапия</h4>
                     <p>Мягкая практика для исследования чувств через творчество. Никаких художественных навыков не требуется.</p>
-                    <span class="price">от 3 800 ₽</span>
+                    <span class="price">от 1 800 ₽</span>
                 </div>
             </div>
         </div>
     </main>
-
 
     <footer>
         <div class="container">
@@ -517,13 +470,14 @@
             <p class="footer-contact"><i class="fas fa-envelope" style="margin-right: 8px; color: #c9b7ab;"></i> hello@vasilenko-psy.ru</p>
             <p class="footer-contact"><i class="fas fa-phone-alt" style="margin-right: 8px; color: #c9b7ab;"></i> +7 (999) 123-45-67</p>
             <p class="footer-contact"><i class="fas fa-map-marker-alt" style="margin-right: 8px; color: #c9b7ab;"></i> Москва, Патриаршие пруды</p>
-            
+           
             <div class="social-icons">
+                <!-- ССЫЛКА НА ВК В ФУТЕРЕ -->
+                <a href="https://vk.ru/id168347190" target="_blank" aria-label="ВКонтакте"><i class="fab fa-vk"></i></a>
                 <a href="#" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
                 <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
             </div>
-            
+           
             <p class="copyright">© 2025 Василенко Екатерина Игоревна. Все права защищены. <br>Лучший специалист из возможных — это про вас.</p>
         </div>
     </footer>
